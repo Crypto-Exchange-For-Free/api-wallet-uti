@@ -1,0 +1,6 @@
+{
+  "missing-otp": "OTP 丢失",
+  "invalid-otp": "OTP 无效",
+  "missing-uid": "UIID 丢失",
+  "expired-otp": "OTP 已到期"
+}

@@ -1,0 +1,9 @@
+{
+  "withdraw-success-title": "Вывод успешен",
+  "withdraw-success-message": "Ваш запрос на вывод средств успешно отправлен.",
+  "withdraw-limit-title": "Достигнут лимит на снятие средств",
+  "peatio-withdraw-failed": "Не удалось выполнить вывод",
+  "unsufficient-eth-balance": "недостаточно eth на балансе для оплаты комиссии eth",
+  "invalid-curreny": "Invalid currency",
+  "broker-not-allowed": "Ваш аккаунт в чит-репорте. Отправьте электронное письмо на адрес {email}, чтобы решить эту проблему."
+}

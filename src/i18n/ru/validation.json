@@ -1,0 +1,7 @@
+{
+  "NOT_EMPTY": "{property} не может быть пустым",
+  "INVALID_EMAIL": "адрес электронной почты недействителен",
+  "INVALID_BOOLEAN": "{property} не является логическим значением",
+  "MIN": "{property} со значением: \"{value}\" должно быть не ниже {constraints.0}, ow и {message}",
+  "MAX": "{property} со значением: \"{value}\" должно быть меньше, чем {constraints.0}, ow и {message}"
+}

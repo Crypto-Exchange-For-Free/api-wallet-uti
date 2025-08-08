@@ -1,0 +1,6 @@
+{
+  "missing-otp": "OTP отсутствует",
+  "invalid-otp": "OTP недействителен",
+  "missing-uid": "UID отсутствует",
+  "expired-otp": "Отп с истекшим сроком действия"
+}

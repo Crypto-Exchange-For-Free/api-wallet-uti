@@ -1,0 +1,6 @@
+{
+  "invalid-currency": "잘못된 통화",
+  "invalid-amount": "잘못된 금액",
+  "insufficient-balance": "이 거래를 완료하려면 {more_balance} {currency} 이(가) 더 필요합니다. 귀하의 계정에 {balance} {currency} 이(가) 있습니다.",
+  "generate-wallet-failed": "지갑 생성에 실패했습니다"
+}

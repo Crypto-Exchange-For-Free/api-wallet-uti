@@ -1,0 +1,6 @@
+{
+  "invalid-currency": "无效货币",
+  "invalid-amount": "无效金额",
+  "insufficient-balance": "需要更多 {more_balance} {currency} 才能完成此交易。您的帐户中有 {balance} {currency}。",
+  "generate-wallet-failed": "生成钱包失败"
+}

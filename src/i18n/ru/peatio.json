@@ -1,0 +1,6 @@
+{
+  "invalid-currency": "Неверная валюта",
+  "invalid-amount": "Неверная сумма",
+  "insufficient-balance": "Для завершения этой транзакции нужно еще {more_balance} {currency}. В вашем аккаунте есть {balance} {currency}.",
+  "generate-wallet-failed": "Не удалось создать кошелек"
+}

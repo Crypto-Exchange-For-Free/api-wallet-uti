@@ -1,0 +1,6 @@
+{
+  "invalid-currency": "Invalid currency",
+  "invalid-amount": "Invalid amount",
+  "insufficient-balance": "Need more {more_balance} {currency} to complete this transaction. You have {balance} {currency} in your account.",
+  "generate-wallet-failed": "Failed to generate wallet"
+}

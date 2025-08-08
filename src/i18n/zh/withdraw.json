@@ -1,0 +1,9 @@
+{
+  "withdraw-success-title": "提现成功",
+  "withdraw-success-message": "您的提现请求已成功提交。",
+  "withdraw-limit-title": "达到提现限额",
+  "peatio-withdraw-failed": "提现失败",
+  "insufficient-eth-balance": "ETH 余额不足以支付 ETH 费用",
+  "invalid-curreny": "Invalid currency",
+  "broker-not-allowed": "您的帐户出现在作弊报告中。请发送电子邮件至 {email} 来解决此问题。"
+}

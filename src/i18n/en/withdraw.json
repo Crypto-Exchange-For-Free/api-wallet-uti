@@ -1,0 +1,9 @@
+{
+  "withdraw-success-title": "Withdrawal successful",
+  "withdraw-success-message": "Your withdrawal request has been successfully submitted.",
+  "withdraw-limit-title": "Withdrawal limit reached",
+  "peatio-withdraw-failed": "Withdrawal failed",
+  "insufficient-eth-balance": "Insufficient eth balance to pay eth fee",
+  "invalid-curreny": "Invalid currency",
+  "broker-not-allowed": "Your account in cheat report. Let email {email} to resolve this issue."
+}

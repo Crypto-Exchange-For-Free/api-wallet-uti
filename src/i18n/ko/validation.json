@@ -1,0 +1,7 @@
+{
+   "NOT_EMPTY": "{property} 은 비워둘 수 없습니다.",
+   "INVALID_EMAIL": "이메일이 유효하지 않습니다.",
+   "INVALID_BOOLEAN": "{property} 은 부울이 아닙니다.",
+   "MIN": "값이 있는 {property}: \"{value}\"은(는) 최소한 {constraints.0}, ow 및 {message}여야 합니다.",
+   "MAX": "값이 있는 {property}: \"{value}\"은(는) {constraints.0}, ow 및 {message}보다 작아야 합니다."
+}

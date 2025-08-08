@@ -1,0 +1,9 @@
+{
+  "withdraw-success-title": "철회 성공",
+  "withdraw-success-message": "귀하의 출금 요청이 성공적으로 제출되었습니다.",
+  "withdrawal-limit-title": "인출 한도에 도달했습니다",
+  "peatio-withdraw-failed": "철회 실패",
+  "insufficient-eth-balance": "ETH 수수료를 지불하기에 부족한 eth 잔액",
+  "invalid-curreny": "Invalid currency",
+  "broker-not-allowed": "귀하의 계정이 치트 신고에 포함되었습니다. 이 문제를 해결하려면 {email} 로 이메일을 보내주세요."
+}

@@ -1,0 +1,6 @@
+{
+  "missing-otp": "OTP가 없습니다",
+  "invalid-otp": "OTP가 유효하지 않습니다",
+  "missing-uid": "UIID가 누락되었습니다",
+  "expired-otp": "만료된 OTP"
+}
